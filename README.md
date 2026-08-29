@@ -4,11 +4,11 @@
 
 Java | Spring Boot | JavaFX | Thymeleaf | MySQL | Maven | Git
 
-* 🎓 Estudante de Sistemas de Informação
-* 💻 Focado no desenvolvimento de aplicações com Java
-* 🌐 Desenvolvo aplicações web com Spring Boot e Thymeleaf
-* 🖥️ Também construo aplicações desktop com JavaFX
-* 🚀 Buscando evoluir profissionalmente e conquistar uma oportunidade na área
+*  Estudante de Sistemas de Informação
+*  Focado no desenvolvimento de aplicações com Java
+*  Desenvolvo aplicações web com Spring Boot e Thymeleaf
+*  Também construo aplicações desktop com JavaFX
+*  Buscando evoluir profissionalmente e conquistar uma oportunidade na área
 
 ## Tecnologias
 
