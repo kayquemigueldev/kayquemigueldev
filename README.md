@@ -1,4 +1,4 @@
-# Olá, seja bem-vindo ao meu perfil! 👋
+# Olá, seja bem-vindo ao meu perfil! 
 
 ## Eu sou Kayque Miguel, desenvolvedor Java em formação ☕
 
