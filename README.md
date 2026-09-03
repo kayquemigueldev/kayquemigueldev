@@ -1,6 +1,6 @@
 # Olá, seja bem-vindo ao meu perfil! 
 
-## Eu sou Kayque Miguel, desenvolvedor Java em formação ☕
+## Eu sou Kayque Miguel, desenvolvedor Java em formação 
 
 Java | Spring Boot | JavaFX | Thymeleaf | MySQL | Maven | Git
 
